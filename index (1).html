@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Natura Pharm — Salud a base de plantas</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ══════════════════════════════════════ -->
+  <!--  NAVEGACIÓN LATERAL                   -->
+  <!-- ══════════════════════════════════════ -->
+  <nav class="side-nav" id="sideNav">
+    <div class="nav-logo">N·P</div>
+    <ul class="nav-dots">
+      <li><button class="nav-dot active" data-target="hero" title="Inicio"><span class="dot-label">Inicio</span></button></li>
+      <li><button class="nav-dot" data-target="about" title="Sobre el proyecto"><span class="dot-label">Proyecto</span></button></li>
+      <li><button class="nav-dot" data-target="team" title="Integrantes"><span class="dot-label">Equipo</span></button></li>
+      <li><button class="nav-dot" data-target="video" title="Video"><span class="dot-label">Video</span></button></li>
+      <li><button class="nav-dot" data-target="subjects" title="Materias"><span class="dot-label">Materias</span></button></li>
+      <li><button class="nav-dot" data-target="closing" title="Cierre"><span class="dot-label">Cierre</span></button></li>
+    </ul>
+  </nav>
+
+  <!-- ══════════════════════════════════════ -->
+  <!--  SECCIÓN 1: HERO                      -->
+  <!-- ══════════════════════════════════════ -->
+  <section class="section" id="hero">
+    <!-- Decoraciones de fondo -->
+    <div class="bg-circle bg-circle--1"></div>
+    <div class="bg-circle bg-circle--2"></div>
+    <div class="leaf-deco leaf-deco--tl">⟆</div>
+    <div class="leaf-deco leaf-deco--br">⟆</div>
+
+    <div class="hero-content">
+      <p class="hero-eyebrow animate-fade-up">Proyecto Escolar Interdisciplinario</p>
+      <h1 class="hero-title animate-fade-up delay-1">
+        <span class="title-main">NATURA</span>
+        <span class="title-accent">PHARM</span>
+      </h1>
+      <div class="hero-divider animate-fade-up delay-2"></div>
+      <p class="hero-subtitle animate-fade-up delay-3">Salud a base de plantas</p>
+      <button class="hero-cta animate-fade-up delay-4" onclick="scrollToSection('about')">
+        Descubrir <span class="cta-arrow">↓</span>
+      </button>
+    </div>
+
+    <!-- Indicador de scroll -->
+    <div class="scroll-indicator animate-fade-up delay-5">
+      <div class="scroll-line"></div>
+      <span>scroll</span>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════ -->
+  <!--  SECCIÓN 2: SOBRE EL PROYECTO         -->
+  <!-- ══════════════════════════════════════ -->
+  <section class="section section--light" id="about">
+    <div class="section-inner">
+      <div class="section-label reveal">02 — Sobre el proyecto</div>
+
+      <div class="about-grid">
+        <div class="about-text">
+          <h2 class="section-title reveal">Una exploración<br><em>multidisciplinaria</em></h2>
+          <p class="about-body reveal">
+            Natura Pharm nace como un proyecto escolar que une distintas áreas del conocimiento
+            para explorar el poder curativo de las plantas medicinales. Desde su historia milenaria
+            hasta su aplicación contemporánea, este proyecto integra saberes que van más allá del aula.
+          </p>
+          <p class="about-body reveal">
+            Investigamos, analizamos y presentamos cómo la naturaleza ha sido fuente de salud
+            a través del tiempo, conectando ciencia, lenguaje y cultura.
+          </p>
+        </div>
+
+        <div class="about-badges">
+          <div class="badge reveal">
+            <div class="badge-icon">✦</div>
+            <div class="badge-name">Español</div>
+            <div class="badge-desc">Comunicación, análisis textual y redacción científica</div>
+          </div>
+          <div class="badge reveal">
+            <div class="badge-icon">◈</div>
+            <div class="badge-name">Historia</div>
+            <div class="badge-desc">Contexto histórico de la medicina herbal y su evolución</div>
+          </div>
+          <div class="badge reveal">
+            <div class="badge-icon">◇</div>
+            <div class="badge-name">Matemáticas</div>
+            <div class="badge-desc">Dosificación, estadísticas y análisis de datos cuantitativos</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════ -->
+  <!--  SECCIÓN 3: INTEGRANTES               -->
+  <!-- ══════════════════════════════════════ -->
+  <section class="section" id="team">
+    <div class="section-inner">
+      <div class="section-label reveal">03 — El equipo</div>
+      <h2 class="section-title section-title--center reveal">Integrantes del<br><em>proyecto</em></h2>
+
+      <div class="team-grid">
+
+        <div class="team-card reveal">
+          <div class="card-avatar">T</div>
+          <div class="card-name">Teo</div>
+          <div class="card-role">Investigación histórica</div>
+          <div class="card-line"></div>
+          <p class="card-desc">Exploró los orígenes de la medicina herbal a través de distintas civilizaciones.</p>
+        </div>
+
+        <div class="team-card reveal team-card--featured">
+          <div class="card-avatar">L</div>
+          <div class="card-name">Lila</div>
+          <div class="card-role">Redacción & comunicación</div>
+          <div class="card-line"></div>
+          <p class="card-desc">Desarrolló el análisis lingüístico y la presentación escrita del proyecto.</p>
+        </div>
+
+        <div class="team-card reveal">
+          <div class="card-avatar">L</div>
+          <div class="card-name">Lucas</div>
+          <div class="card-role">Análisis cuantitativo</div>
+          <div class="card-line"></div>
+          <p class="card-desc">Trabajó en estadísticas, gráficas y datos sobre el uso de plantas medicinales.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════ -->
+  <!--  SECCIÓN 4: VIDEO                     -->
+  <!-- ══════════════════════════════════════ -->
+  <section class="section section--light" id="video">
+    <div class="section-inner">
+      <div class="section-label reveal">04 — El video</div>
+      <h2 class="section-title section-title--center reveal">Nuestro proyecto<br><em>en acción</em></h2>
+
+      <div class="video-wrapper reveal">
+        <div class="video-container" id="videoContainer">
+          <!-- INSTRUCCIONES: Reemplaza el src del iframe con tu link de YouTube o video local -->
+          <!-- Para YouTube: usa el formato https://www.youtube.com/embed/TU_ID_DE_VIDEO -->
+          <!-- Para video local: usa la etiqueta <video> en lugar del iframe -->
+
+          <div class="video-placeholder" id="videoPlaceholder">
+            <div class="play-ring">
+              <button class="play-btn" id="playBtn" aria-label="Reproducir video">
+                <svg viewBox="0 0 24 24" fill="currentColor" width="28" height="28">
+                  <path d="M8 5v14l11-7z"/>
+                </svg>
+              </button>
+            </div>
+            <p class="video-label">Ver presentación del proyecto</p>
+            <p class="video-hint">Haz clic para reproducir</p>
+          </div>
+
+          <!-- El iframe se carga cuando el usuario hace clic -->
+          <iframe
+            id="projectVideo"
+            class="video-iframe hidden"
+            src=""
+            data-src="https://www.youtube.com/embed/GYMCOnlaOaw?autoplay=1"
+            title="Natura Pharm — Presentación del proyecto"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen>
+          </iframe>
+        </div>
+        <p class="video-caption">Presentación audiovisual · Natura Pharm · 2025</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════ -->
+  <!--  SECCIÓN 5: MATERIAS                  -->
+  <!-- ══════════════════════════════════════ -->
+  <section class="section" id="subjects">
+    <div class="section-inner">
+      <div class="section-label reveal">05 — Integración curricular</div>
+      <h2 class="section-title section-title--center reveal">Las materias que<br><em>lo hacen posible</em></h2>
+
+      <div class="subjects-grid">
+
+        <div class="subject-block reveal">
+          <div class="subject-number">01</div>
+          <div class="subject-icon">📖</div>
+          <h3 class="subject-name">Español</h3>
+          <p class="subject-desc">
+            Desarrollamos habilidades de investigación documental, análisis de textos científicos
+            y redacción de informes. Aprendimos a comunicar ideas complejas de forma clara y estructurada,
+            utilizando un vocabulario técnico apropiado para el ámbito farmacéutico natural.
+          </p>
+          <ul class="subject-topics">
+            <li>Análisis de textos científicos</li>
+            <li>Redacción de informe académico</li>
+            <li>Vocabulario técnico especializado</li>
+          </ul>
+        </div>
+
+        <div class="subject-block subject-block--accent reveal">
+          <div class="subject-number">02</div>
+          <div class="subject-icon">🏛️</div>
+          <h3 class="subject-name">Historia</h3>
+          <p class="subject-desc">
+            Investigamos el uso de plantas medicinales desde las civilizaciones antiguas —Egipto,
+            Grecia, los pueblos indígenas de América— hasta la farmacología moderna. Entendimos
+            cómo el conocimiento herbal ha moldea do la medicina a través del tiempo.
+          </p>
+          <ul class="subject-topics">
+            <li>Medicina en civilizaciones antiguas</li>
+            <li>Etnobotánica y pueblos originarios</li>
+            <li>Evolución de la farmacología</li>
+          </ul>
+        </div>
+
+        <div class="subject-block reveal">
+          <div class="subject-number">03</div>
+          <div class="subject-icon">📐</div>
+          <h3 class="subject-name">Matemáticas</h3>
+          <p class="subject-desc">
+            Aplicamos conceptos de dosificación, proporciones y estadística para analizar la
+            efectividad de distintas plantas. Creamos gráficas comparativas y calculamos
+            concentraciones y porcentajes de uso en distintos contextos medicinales.
+          </p>
+          <ul class="subject-topics">
+            <li>Proporciones y dosificación</li>
+            <li>Estadísticas de uso medicinal</li>
+            <li>Gráficas y análisis de datos</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════ -->
+  <!--  SECCIÓN 6: CIERRE                    -->
+  <!-- ══════════════════════════════════════ -->
+  <section class="section section--dark" id="closing">
+    <div class="bg-circle bg-circle--dark1"></div>
+    <div class="bg-circle bg-circle--dark2"></div>
+
+    <div class="closing-content">
+      <div class="closing-symbol reveal">✦</div>
+      <p class="closing-eyebrow reveal">Natura Pharm · 2025</p>
+      <h2 class="closing-title reveal">Gracias por ver<br><em>nuestro proyecto</em></h2>
+      <p class="closing-body reveal">
+        Este trabajo es el resultado del esfuerzo colectivo de Teo, Lila y Lucas,
+        quienes exploraron la ciencia de las plantas con curiosidad, dedicación y trabajo en equipo.
+      </p>
+      <div class="closing-divider reveal"></div>
+      <p class="closing-names reveal">Teo &nbsp;·&nbsp; Lila &nbsp;·&nbsp; Lucas</p>
+      <button class="closing-btn reveal" onclick="scrollToSection('hero')">
+        Volver al inicio ↑
+      </button>
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
